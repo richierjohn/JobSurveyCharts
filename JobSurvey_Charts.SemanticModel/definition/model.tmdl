@@ -1,0 +1,25 @@
+model Model
+	culture: en-IN
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+/// Errors in queries that were loaded on 16-06-2026 21:56:03.
+queryGroup 'Query Errors - 16-06-2026 21:56:03'
+
+	annotation PBI_QueryGroupOrder = 0
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Data Professional Survey","Errors in Data Professional Survey"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'Data Professional Survey'
+ref table DateTableTemplate_2fc9adde-25fa-4d50-8e18-8e5bb5f6913f
+ref table LocalDateTable_00a68a46-a100-4d9d-805e-cf3272594ae5
+
+ref cultureInfo en-IN
+

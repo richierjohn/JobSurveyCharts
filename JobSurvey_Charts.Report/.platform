@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "JobSurvey_Charts"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "abb15d2b-0a4c-4364-aa3f-b0d827932258"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "JobSurvey_Charts"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "19a27a9a-7263-495e-8656-7fb76c0d62b7"
+  }
+}

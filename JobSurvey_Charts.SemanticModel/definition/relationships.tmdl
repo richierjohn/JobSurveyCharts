@@ -1,0 +1,5 @@
+relationship 6168b416-a162-4989-b8fc-4529060b168a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Data Professional Survey'.'Date Taken (America/New_York)'
+	toColumn: LocalDateTable_00a68a46-a100-4d9d-805e-cf3272594ae5.Date
+
